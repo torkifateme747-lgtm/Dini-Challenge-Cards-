@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<!-- saved from url=(0063)file:///C:/Users/amirali/Downloads/online_viewer_net%20(54).htm -->
+<html lang="fa" dir="rtl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>فلش‌کارت درس دهم: پایه‌های استوار</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Vazirmatn', 'Segoe UI', Tahoma, Arial, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 40%, #0f3460 100%);
+    min-height: 100vh;
+    padding: 20px 15px 40px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 20px 30px;
+    background: linear-gradient(135deg, rgba(255,255,255,0.12), rgba(255,255,255,0.05));
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.18);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    width: 100%;
+    max-width: 900px;
+  }
+
+  .header h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    background: linear-gradient(90deg, #f9d423, #ff4e50, #f9d423);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+  }
+
+  .header h2 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #e0e0ff;
+    margin-bottom: 8px;
+  }
+
+  .header .teacher-info {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #a8d8ea;
+    padding: 8px 16px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 12px;
+    display: inline-block;
+    margin-top: 6px;
+    border: 1px solid rgba(168, 216, 234, 0.3);
+  }
+
+  /* ===== منوی دکمه‌ها ===== */
+  .menu-container {
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+
+  .menu-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    padding: 18px 24px;
+    font-family: inherit;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #fff;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    position: relative;
+    overflow: hidden;
+    text-align: right;
+    line-height: 1.6;
+  }
+
+  .menu-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.5s;
+  }
+
+  .menu-btn:hover::before {
+    left: 100%;
+  }
+
+  .menu-btn:hover {
+    transform: translateY(-3px) scale(1.015);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+  }
+
+  .menu-btn:active {
+    transform: translateY(0) scale(0.99);
+  }
+
+  .menu-btn .btn-number {
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: 800;
+    border: 2px solid rgba(255,255,255,0.4);
+  }
+
+  .menu-btn .btn-text {
+    flex: 1;
+  }
+
+  .menu-btn .btn-icon {
+    flex-shrink: 0;
+    font-size: 1.5rem;
+    opacity: 0.8;
+  }
+
+  /* رنگ‌های دکمه‌ها */
+  .menu-btn.c1 { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+  .menu-btn.c2 { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+  .menu-btn.c3 { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); color: #0a2540; }
+  .menu-btn.c4 { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); color: #0a3a2a; }
+  .menu-btn.c5 { background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); color: #4a1a2a; }
+  .menu-btn.c6 { background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%); color: #2a1a3a; }
+  .menu-btn.c7 { background: linear-gradient(135deg, #fccb90 0%, #d57eeb 100%); color: #2a1a3a; }
+  .menu-btn.c8 { background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%); color: #1a2a4a; }
+  .menu-btn.c9 { background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%); color: #4a1a1a; }
+  .menu-btn.c10 { background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%); color: #1a2a4a; }
+  .menu-btn.c11 { background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%); color: #4a2a1a; }
+  .menu-btn.c12 { background: linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%); color: #1a3a2a; }
+  .menu-btn.c13 { background: linear-gradient(135deg, #d4fc79 0%, #96e6a1 100%); color: #1a3a1a; }
+  .menu-btn.c14 { background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%); }
+  .menu-btn.c15 { background: linear-gradient(135deg, #0abde3 0%, #006ba6 100%); }
+  .menu-btn.c16 { background: linear-gradient(135deg, #b8c6db 0%, #f5f7fa 100%); color: #2a2a3a; }
+  .menu-btn.c17 { background: linear-gradient(135deg, #f6d365 0%, #fda085 100%); color: #4a2a0a; }
+  .menu-btn.c18 { background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); color: #2a1a2a; }
+
+  .menu-btn.review-btn {
+    background: linear-gradient(135deg, #ffd700 0%, #ff8c00 50%, #ffd700 100%);
+    color: #3a1a00;
+    font-size: 1.3rem;
+    font-weight: 800;
+    border: 2px solid rgba(255,215,0,0.5);
+    text-shadow: 0 1px 2px rgba(255,255,255,0.4);
+  }
+  .menu-btn.review-btn .btn-number {
+    background: rgba(255,140,0,0.35);
+    border-color: rgba(255,215,0,0.7);
+  }
+
+  /* ===== بخش فلش‌کارت ===== */
+  .flashcard-section {
+    width: 100%;
+    max-width: 900px;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .flashcard-section.active {
+    display: flex;
+  }
+
+  .card-nav-top {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .back-to-menu {
+    padding: 12px 22px;
+    font-family: inherit;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #fff;
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.25s;
+    box-shadow: 0 4px 12px rgba(231,76,60,0.4);
+  }
+  .back-to-menu:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(231,76,60,0.6);
+  }
+
+  .card-counter {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #f9d423;
+    background: rgba(255,255,255,0.1);
+    padding: 10px 20px;
+    border-radius: 12px;
+    border: 1px solid rgba(249,212,35,0.3);
+  }
+
+  .card-progress {
+    width: 100%;
+    height: 8px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 4px;
+    margin-bottom: 22px;
+    overflow: hidden;
+  }
+  .card-progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #f9d423, #ff4e50);
+    border-radius: 4px;
+    transition: width 0.4s ease;
+  }
+
+  /* کارت سه‌بعدی */
+  .card-scene {
+    width: 100%;
+    max-width: 820px;
+    perspective: 1800px;
+    margin-bottom: 24px;
+  }
+
+  .card {
+    position: relative;
+    width: 100%;
+    min-height: 380px;
+    transform-style: preserve-3d;
+    transition: transform 0.7s cubic-bezier(0.4, 0.2, 0.2, 1);
+    cursor: pointer;
+  }
+
+  .card.flipped {
+    transform: rotateY(180deg);
+  }
+
+  .card-face {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    border-radius: 24px;
+    padding: 40px 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.45);
+    border: 2px solid rgba(255,255,255,0.18);
+    overflow-y: auto;
+  }
+
+  .card-front {
+    background: linear-gradient(145deg, #2c3e6b, #1a2547);
+    color: #fff;
+  }
+
+  .card-back {
+    background: linear-gradient(145deg, #1e3a2f, #0f2b1f);
+    color: #e8ffe8;
+    transform: rotateY(180deg);
+  }
+
+  .card-face .label {
+    font-size: 1rem;
+    font-weight: 700;
+    padding: 6px 18px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+  }
+  .card-front .label {
+    background: rgba(249,212,35,0.2);
+    color: #f9d423;
+    border: 1px solid rgba(249,212,35,0.4);
+  }
+  .card-back .label {
+    background: rgba(67,233,123,0.2);
+    color: #43e97b;
+    border: 1px solid rgba(67,233,123,0.4);
+  }
+
+  .card-face .content {
+    font-size: 1.45rem;
+    font-weight: 600;
+    line-height: 1.9;
+    max-width: 100%;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+
+  .card-back .content {
+    font-size: 1.3rem;
+    line-height: 2;
+  }
+
+  .tap-hint {
+    margin-top: 28px;
+    padding: 14px 30px;
+    font-family: inherit;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #1a2547;
+    background: linear-gradient(135deg, #f9d423, #ffb347);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.25s;
+    box-shadow: 0 4px 15px rgba(249,212,35,0.4);
+    animation: pulse 2s infinite;
+  }
+  .tap-hint:hover {
+    transform: scale(1.06);
+    box-shadow: 0 6px 22px rgba(249,212,35,0.6);
+  }
+
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 4px 15px rgba(249,212,35,0.4); }
+    50% { box-shadow: 0 4px 28px rgba(249,212,35,0.8); }
+  }
+
+  /* ناوبری پایین کارت */
+  .card-nav-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .nav-btn {
+    padding: 14px 32px;
+    font-family: inherit;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #fff;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: all 0.25s;
+    box-shadow: 0 4px 14px rgba(79,172,254,0.4);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .nav-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(79,172,254,0.6);
+  }
+  .nav-btn:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+  }
+
+  .nav-btn.prev-btn {
+    background: linear-gradient(135deg, #a18cd1, #8e6fd1);
+    box-shadow: 0 4px 14px rgba(161,140,209,0.4);
+  }
+  .nav-btn.next-btn {
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+    color: #0a3a2a;
+    box-shadow: 0 4px 14px rgba(67,233,123,0.4);
+  }
+
+  /* اسکرول‌بار سفارشی */
+  .card-face::-webkit-scrollbar { width: 6px; }
+  .card-face::-webkit-scrollbar-track { background: rgba(255,255,255,0.08); border-radius: 3px; }
+  .card-face::-webkit-scrollbar-thumb { background: rgba(249,212,35,0.5); border-radius: 3px; }
+
+  @media (max-width: 640px) {
+    .header h1 { font-size: 1.45rem; }
+    .header h2 { font-size: 1.1rem; }
+    .header .teacher-info { font-size: 0.95rem; }
+    .menu-btn { font-size: 1rem; padding: 14px 16px; }
+    .menu-btn .btn-number { width: 34px; height: 34px; font-size: 1rem; }
+    .card { min-height: 330px; }
+    .card-face { padding: 28px 20px; }
+    .card-face .content { font-size: 1.15rem; }
+    .card-back .content { font-size: 1.05rem; }
+    .tap-hint { font-size: 1rem; padding: 12px 22px; }
+    .nav-btn { padding: 12px 20px; font-size: 1rem; }
+    .card-counter { font-size: 0.95rem; padding: 8px 14px; }
+    .back-to-menu { font-size: 0.9rem; padding: 10px 16px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- هدر -->
+<div class="header"><h1>چالش کارت
+  </h1><h1>دین و زندگی پایه دوازدهم مشترک</h1>
+  <h2>درس نهم - پایه های استوار</h2>
+  <div class="teacher-info">تهیه و تنظیم: دبیر فاطمه ترکی — استان لرستان، شهرستان نورآباد</div>
+</div>
+
+<!-- منوی اصلی -->
+<div id="menuContainer" class="menu-container" style="display: flex;"><button class="menu-btn c1">
+        <span class="btn-number">۱</span>
+        <span class="btn-text">۱- تدبر در آیات و احادیث</span>
+        <span class="btn-icon">📚</span>
+      </button><button class="menu-btn c2">
+        <span class="btn-number">۲</span>
+        <span class="btn-text">۲- گزینه صحیح و غلط</span>
+        <span class="btn-icon">📚</span>
+      </button><button class="menu-btn c3">
+        <span class="btn-number">۳</span>
+        <span class="btn-text">۳- گزینه مناسب را انتخاب کنید</span>
+        <span class="btn-icon">📚</span>
+      </button><button class="menu-btn c4">
+        <span class="btn-number">۴</span>
+        <span class="btn-text">۴- ارتباط مفاهیم</span>
+        <span class="btn-icon">📚</span>
+      </button><button class="menu-btn c5">
+        <span class="btn-number">۵</span>
+        <span class="btn-text">۵- اصطلاحات را تعریف کنید</span>
+        <span class="btn-icon">📚</span>
+      </button><button class="menu-btn c6">
+        <span class="btn-number">۶</span>
+        <span class="btn-text">۶- پاسخ کوتاه به سوالات</span>
+        <span class="btn-icon">📚</span>
+      </button><button class="menu-btn c7">
+        <span class="btn-number">۷</span>
+        <span class="btn-text">۷- پاسخ تشریحی به سوالات</span>
+        <span class="btn-icon">📚</span>
+      </button><button class="menu-btn review-btn">
+      <span class="btn-number">🔁</span>
+      <span class="btn-text">مرور تمام سوالات (۱۸ سوال)</span>
+      <span class="btn-icon">⭐</span>
+    </button></div>
+
+<!-- بخش فلش‌کارت -->
+<div id="flashcardSection" class="flashcard-section">
+  <div class="card-nav-top">
+    <button class="back-to-menu" onclick="backToMenu()">🔙 بازگشت به منو</button>
+    <div id="cardCounter" class="card-counter">۱ / ۳</div>
+  </div>
+  <div class="card-progress">
+    <div id="progressBar" class="card-progress-bar" style="width: 33.3333%;"></div>
+  </div>
+  <div class="card-scene">
+    <div id="flashcard" class="card" onclick="flipCard(event)">
+      <div class="card-face card-front">
+        <span class="label">❓ سوال</span>
+        <div id="questionText" class="content">زنان مدینه، برای بهره‌مندی دانش در کلاس علمی حضرت فاطمه(س) شرکت می‌کردند. (ص / غ)</div>
+        <button class="tap-hint" onclick="flipCard(event)">👆 برای دیدن پاسخ ضربه بزنید</button>
+      </div>
+      <div class="card-face card-back">
+        <span class="label">✅ پاسخ</span>
+        <div id="answerText" class="content">صحیح ✅</div>
+        <button class="tap-hint" onclick="flipCard(event)" style="background:linear-gradient(135deg,#43e97b,#38f9d7); color:#0a3a2a;">👆 برای دیدن سوال ضربه بزنید</button>
+      </div>
+    </div>
+  </div>
+  <div class="card-nav-bottom">
+    <button id="prevBtn" class="nav-btn prev-btn" onclick="prevCard()" disabled="">◀ قبلی</button>
+    <button id="nextBtn" class="nav-btn next-btn" onclick="nextCard()">بعدی ▶</button>
+  </div>
+</div>
+
+<script>
+  /* =============================================
+     داده‌ها: تمام سوالات و پاسخ‌ها از فایل
+     ============================================= */
+  const sections = [
+    {
+      title: "۱- تدبر در آیات و احادیث",
+      colorClass: "c1",
+      questions: [
+        {
+          q: "با توجه به آیه شریفه «لَقَدْ أَرْسَلْنَا رُسُلَنَا بِالْبَيِّنَاتِ وَأَنزَلْنَا مَعَهُمُ الْكِتَابَ وَالْمِيزَانَ لِيَقُومَ النَّاسُ بِالْقِسْطِ»، هدف از ارسال انبیای الهی با کتاب و میزان چه می‌باشد؟",
+          a: "تحقق عدالت اجتماعی (با قدرت مردم)"
+        },
+        {
+          q: "به تعبیر قرآن، آیه شریفه «يَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ وَأُولِي الْأَمْرِ مِنكُمْ...» به کدام معیار تمدن اسلامی اشاره دارد؟",
+          a: "پذیرش و اطاعت الهی و نفی حکومت طاغوت"
+        },
+        {
+          q: "سخن پیامبر(ص) که فرمود: «هیچ مردی نیست که زنی از محارم خود را شاد کند، مگر آنکه خداوند، روز قیامت او را شاد خواهد کرد» به کدام‌یک از معیارهای تمدن اسلامی اشاره دارد؟",
+          a: "ارتقای جایگاه خانواده برای رشد انسان‌ها"
+        }
+      ]
+    },
+    {
+      title: "۲- گزینه صحیح و غلط",
+      colorClass: "c2",
+      questions: [
+        {
+          q: "زنان مدینه، برای بهره‌مندی دانش در کلاس علمی حضرت فاطمه(س) شرکت می‌کردند. (ص / غ)",
+          a: "صحیح ✅"
+        },
+        {
+          q: "موقعیت زن در اروپا و سایر مناطق جهان، از موقعیت زن و خانواده در تمدن اسلامی بسیار برتر بود. (ص / غ)",
+          a: "غلط ❌"
+        },
+        {
+          q: "برخی از قسمت‌های قرآن، بیانگر دعوت انسان‌ها به تفکر و خردورزی می‌باشد. (ص / غ)",
+          a: "غلط ❌"
+        }
+      ]
+    },
+    {
+      title: "۳- گزینه مناسب را انتخاب کنید",
+      colorClass: "c3",
+      questions: [
+        {
+          q: "رسول خدا(ص) در کنار دعوت به توحید، انسان‌ها را با کدام بعد دیگر از زندگی آشنا کرد؟\nالف: زندگی در دنیا\nب: ساده‌زیستی\nج: زندگی در آخرت\nد: زندگی اجتماعی",
+          a: "زندگی در آخرت (گزینه ج)"
+        },
+        {
+          q: "حضرت فاطمه زهرا درباره چه چیزی فرمودند: «مزد من از مجموع مرواریدهایی که فاصله میان زمین و آسمان را پر کند، بیشتر است»؟\n۱- خدمت به خلق خدا\n۲- نماز شب\n۳- ولایت‌پذیری\n۴- انجام واجبات و ترک محرمات",
+          a: "خدمت به خلق خدا (گزینه ۱)"
+        }
+      ]
+    },
+    {
+      title: "۴- ارتباط مفاهیم",
+      colorClass: "c4",
+      questions: [
+        {
+          q: "ارتباط مفهوم موضوع اولین آیات نازل شده بر پیامبر(ص) را با کدام گزینه کشف می‌کنید؟\nالف: معیار ارتقاء جایگاه زن و خانواده\nب: دانش و آموختن\nج: برپایی جامعه عدالت‌محور",
+          a: "دانش و آموختن (گزینه ب)"
+        },
+        {
+          q: "ارتباط مفهوم «وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا...» را با کدام گزینه کشف می‌کنید؟\nالف: معیار ارتقاء جایگاه زن و خانواده\nب: دانش و آموختن\nج: برپایی جامعه عدالت‌محور",
+          a: "معیار ارتقاء جایگاه زن و خانواده (گزینه الف)"
+        },
+        {
+          q: "ارتباط مفهوم «از مهم‌ترین اهداف پیامبر(ص)» را با کدام گزینه کشف می‌کنید؟\nالف: معیار ارتقاء جایگاه زن و خانواده\nب: دانش و آموختن\nج: برپایی جامعه عدالت‌محور",
+          a: "برپایی جامعه عدالت‌محور (گزینه ج)"
+        }
+      ]
+    },
+    {
+      title: "۵- اصطلاحات را تعریف کنید",
+      colorClass: "c5",
+      questions: [
+        {
+          q: "جامعه عدالت‌محور را تعریف کنید.",
+          a: "جامعه‌ای که در آن مظلوم به آسانی بتواند حق خود را از ظالم بستاند و امکان رشد برای همه انسان‌ها فراهم باشد، نه اینکه نعمت‌ها و ثروت‌های زمین در انحصار گروهی محدود باشد."
+        },
+        {
+          q: "برترین جهاد را تعریف کنید.",
+          a: "سخن حقی که انسان در مقابل سلطانی ستمگر بر زبان آورد."
+        }
+      ]
+    },
+    {
+      title: "۶- پاسخ کوتاه به سوالات",
+      colorClass: "c6",
+      questions: [
+        {
+          q: "یکی از ویژگی‌هایی که قرآن کریم در مورد اوصاف نمازگزاران ذکر می‌کند را بیان کنید.",
+          a: "آنان در مال خود برای محرومان و فقیران نیز حق معینی قرار دادند."
+        },
+        {
+          q: "یکی از خصوصیات فرهنگ علمی دوره اسلامی را بنویسید.",
+          a: "منحصر نبودن علم به طبقه یا قشر خاص بود."
+        }
+      ]
+    },
+    {
+      title: "۷- پاسخ تشریحی به سوالات",
+      colorClass: "c7",
+      questions: [
+        {
+          q: "علت اینکه در دوره تمدن اسلامی، برخی رفتارهای جاهلی نسبت به زن، مجدداً آشکار شد، چه بود؟",
+          a: "با توسعه سرزمین‌های اسلامی و شکل‌گیری حکومت‌هایی که پیامبر و یارانش را اسوه و سرمشق خود قرار نمی‌دادند، بار دیگر برخی رفتارهای جاهلی نسبت به زن پدیدار شد."
+        },
+        {
+          q: "دلیل اینکه یکی از جاهل‌ترین جامعه زمان پیامبر خدا(ص)، مشتاق علم گردید چه بود؟",
+          a: "نزول تدریجی آیات قرآن کریم و دعوت مکرر آن به خردورزی و دانش از یک طرف، و تشویق‌های دائمی پیامبر خدا(ص) از طرف دیگر، سد جاهلیت و خرافه‌گرایی را شکست و یکی از جاهل‌ترین جوامع آن روز را مشتاق علم ساخت."
+        },
+        {
+          q: "دیدگاه ملاصدرا، فیلسوف بزرگ اسلامی درباره هماهنگی میان دین و تفکر عقلی را بیان کنید.",
+          a: "ملاصدرا، فیلسوف بزرگ اسلامی درباره هماهنگی میان دین و تفکر عقلی می‌گوید: نمی‌شود قوانین این دین الهی، که چون خورشید روشن و درخشان است، با دانش استدلالی یقینی مخالفت داشته باشد. نیست باد آن فلسفه‌ای که قوانینش با کتاب قرآن و سنت رسول خدا(ص) و ائمه اطهار مطابقت نداشته باشد."
+        }
+      ]
+    }
+  ];
+
+  /* =============================================
+     وضعیت برنامه
+     ============================================= */
+  let currentSection = -1;   // -1 یعنی منو
+  let currentIndex = 0;
+  let isFlipped = false;
+  let reviewMode = false;    // مرور تمام سوالات
+
+  const menuContainer = document.getElementById('menuContainer');
+  const flashcardSection = document.getElementById('flashcardSection');
+  const questionText = document.getElementById('questionText');
+  const answerText = document.getElementById('answerText');
+  const cardCounter = document.getElementById('cardCounter');
+  const progressBar = document.getElementById('progressBar');
+  const flashcard = document.getElementById('flashcard');
+  const prevBtn = document.getElementById('prevBtn');
+  const nextBtn = document.getElementById('nextBtn');
+
+  /* =============================================
+     صدا (Web Audio API) - بدون فایل خارجی
+     ============================================= */
+  let audioCtx = null;
+
+  function getAudioContext() {
+    if (!audioCtx) {
+      audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    }
+    if (audioCtx.state === 'suspended') {
+      audioCtx.resume();
+    }
+    return audioCtx;
+  }
+
+  function playClickSound(type) {
+    try {
+      const ctx = getAudioContext();
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+
+      if (type === 'flip') {
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(500, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(900, ctx.currentTime + 0.08);
+        gain.gain.setValueAtTime(0.12, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.18);
+        osc.start(ctx.currentTime);
+        osc.stop(ctx.currentTime + 0.2);
+      } else if (type === 'next') {
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(600, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(1000, ctx.currentTime + 0.1);
+        gain.gain.setValueAtTime(0.1, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.15);
+        osc.start(ctx.currentTime);
+        osc.stop(ctx.currentTime + 0.18);
+      } else if (type === 'prev') {
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(800, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(450, ctx.currentTime + 0.1);
+        gain.gain.setValueAtTime(0.1, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.15);
+        osc.start(ctx.currentTime);
+        osc.stop(ctx.currentTime + 0.18);
+      } else if (type === 'menu') {
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(400, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(700, ctx.currentTime + 0.1);
+        osc.frequency.exponentialRampToValueAtTime(500, ctx.currentTime + 0.2);
+        gain.gain.setValueAtTime(0.1, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.25);
+        osc.start(ctx.currentTime);
+        osc.stop(ctx.currentTime + 0.28);
+      }
+    } catch (e) {
+      // صدا در دسترس نیست - بی‌صدا ادامه بده
+    }
+  }
+
+  /* =============================================
+     ساخت منو
+     ============================================= */
+  function buildMenu() {
+    menuContainer.innerHTML = '';
+    sections.forEach((sec, idx) => {
+      const btn = document.createElement('button');
+      btn.className = `menu-btn ${sec.colorClass}`;
+      btn.innerHTML = `
+        <span class="btn-number">${toPersianNum(idx + 1)}</span>
+        <span class="btn-text">${sec.title}</span>
+        <span class="btn-icon">📚</span>
+      `;
+      btn.onclick = () => {
+        playClickSound('menu');
+        openSection(idx);
+      };
+      menuContainer.appendChild(btn);
+    });
+
+    // دکمه مرور تمام سوالات
+    const reviewBtn = document.createElement('button');
+    reviewBtn.className = 'menu-btn review-btn';
+    const totalQ = sections.reduce((sum, s) => sum + s.questions.length, 0);
+    reviewBtn.innerHTML = `
+      <span class="btn-number">🔁</span>
+      <span class="btn-text">مرور تمام سوالات (${toPersianNum(totalQ)} سوال)</span>
+      <span class="btn-icon">⭐</span>
+    `;
+    reviewBtn.onclick = () => {
+      playClickSound('menu');
+      openReview();
+    };
+    menuContainer.appendChild(reviewBtn);
+  }
+
+  function toPersianNum(n) {
+    const persian = ['۰','۱','۲','۳','۴','۵','۶','۷','۸','۹'];
+    return String(n).replace(/\d/g, d => persian[+d]);
+  }
+
+  /* =============================================
+     باز کردن یک بخش
+     ============================================= */
+  function openSection(sectionIdx) {
+    currentSection = sectionIdx;
+    currentIndex = 0;
+    reviewMode = false;
+    isFlipped = false;
+    menuContainer.style.display = 'none';
+    flashcardSection.classList.add('active');
+    renderCard();
+  }
+
+  /* =============================================
+     باز کردن حالت مرور تمام سوالات
+     ============================================= */
+  let reviewQuestions = [];
+
+  function openReview() {
+    reviewQuestions = [];
+    sections.forEach(sec => {
+      sec.questions.forEach(q => {
+        reviewQuestions.push({ q: q.q, a: q.a, sectionTitle: sec.title });
+      });
+    });
+    currentSection = -2; // نشانه مرور
+    currentIndex = 0;
+    reviewMode = true;
+    isFlipped = false;
+    menuContainer.style.display = 'none';
+    flashcardSection.classList.add('active');
+    renderCard();
+  }
+
+  /* =============================================
+     گرفتن سوال فعلی
+     ============================================= */
+  function getCurrentQuestion() {
+    if (reviewMode) {
+      return reviewQuestions[currentIndex];
+    } else {
+      return sections[currentSection].questions[currentIndex];
+    }
+  }
+
+  function getTotalQuestions() {
+    if (reviewMode) return reviewQuestions.length;
+    return sections[currentSection].questions.length;
+  }
+
+  /* =============================================
+     نمایش کارت
+     ============================================= */
+  function renderCard() {
+    const q = getCurrentQuestion();
+    const total = getTotalQuestions();
+
+    // ریست چرخش
+    flashcard.classList.remove('flipped');
+    isFlipped = false;
+
+    // با تاخیر کوتاه محتوا را عوض کن تا انیمیشن چرخش برگشت انجام شود
+    setTimeout(() => {
+      questionText.textContent = q.q;
+      answerText.textContent = q.a;
+    }, 50);
+
+    // شمارنده
+    let counterText = `${toPersianNum(currentIndex + 1)} / ${toPersianNum(total)}`;
+    if (reviewMode) {
+      counterText = `مرور — ${toPersianNum(currentIndex + 1)} / ${toPersianNum(total)}`;
+    }
+    cardCounter.textContent = counterText;
+
+    // نوار پیشرفت
+    progressBar.style.width = `${((currentIndex + 1) / total) * 100}%`;
+
+    // دکمه‌های ناوبری
+    prevBtn.disabled = (currentIndex === 0);
+    nextBtn.disabled = (currentIndex === total - 1);
+
+    // اسکرول به بالا
+    const faces = flashcard.querySelectorAll('.card-face');
+    faces.forEach(f => f.scrollTop = 0);
+  }
+
+  /* =============================================
+     چرخش کارت
+     ============================================= */
+  function flipCard(e) {
+    if (e) {
+      e.stopPropagation();
+      // اگر روی دکمه کلیک شده، صدا پخش کن
+      if (e.target.tagName === 'BUTTON') {
+        playClickSound('flip');
+      }
+    }
+    isFlipped = !isFlipped;
+    flashcard.classList.toggle('flipped', isFlipped);
+  }
+
+  /* =============================================
+     ناوبری
+     ============================================= */
+  function nextCard() {
+    const total = getTotalQuestions();
+    if (currentIndex < total - 1) {
+      playClickSound('next');
+      currentIndex++;
+      renderCard();
+    }
+  }
+
+  function prevCard() {
+    if (currentIndex > 0) {
+      playClickSound('prev');
+      currentIndex--;
+      renderCard();
+    }
+  }
+
+  function backToMenu() {
+    playClickSound('menu');
+    currentSection = -1;
+    currentIndex = 0;
+    reviewMode = false;
+    isFlipped = false;
+    flashcardSection.classList.remove('active');
+    menuContainer.style.display = 'flex';
+    flashcard.classList.remove('flipped');
+  }
+
+  /* =============================================
+     کیبورد (اختیاری)
+     ============================================= */
+  document.addEventListener('keydown', (e) => {
+    if (!flashcardSection.classList.contains('active')) return;
+    if (e.key === 'ArrowLeft') {
+      e.preventDefault();
+      nextCard();
+    } else if (e.key === 'ArrowRight') {
+      e.preventDefault();
+      prevCard();
+    } else if (e.key === ' ' || e.key === 'Enter') {
+      e.preventDefault();
+      flipCard();
+    }
+  });
+
+  /* =============================================
+     راه‌اندازی اولیه
+     ============================================= */
+  buildMenu();
+</script>
+
+
+</body></html>

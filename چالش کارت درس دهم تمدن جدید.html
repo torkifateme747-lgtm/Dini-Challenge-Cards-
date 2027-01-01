@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<!-- saved from url=(0063)file:///C:/Users/amirali/Downloads/online_viewer_net%20(55).htm -->
+<html lang="fa" dir="rtl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>فلش‌کارت درس ۱۲: نگاهی به تمدن جدید</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Vazirmatn', 'B Nazanin', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    min-height: 100vh;
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* ===== هدر ===== */
+  .header {
+    text-align: center;
+    margin-bottom: 18px;
+    width: 100%;
+    max-width: 900px;
+  }
+  .header h1 {
+    font-size: 2.1rem;
+    font-weight: 900;
+    background: linear-gradient(90deg, #ffd700, #ff8c00, #ffd700);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: 1px;
+    text-shadow: 0 0 30px rgba(255, 215, 0, 0.35);
+    margin-bottom: 6px;
+  }
+  .header .teacher {
+    font-size: 1.15rem;
+    color: #7ec8e3;
+    font-weight: 700;
+    line-height: 1.9;
+    background: rgba(255,255,255,0.06);
+    border-radius: 14px;
+    padding: 8px 18px;
+    display: inline-block;
+    border: 1px solid rgba(126, 200, 227, 0.35);
+    box-shadow: 0 4px 18px rgba(0,0,0,0.3);
+  }
+
+  /* ===== منو ===== */
+  #menuScreen {
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    animation: fadeIn 0.6s ease;
+  }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(20px);} to { opacity:1; transform: translateY(0);} }
+
+  .menu-title {
+    font-size: 1.25rem;
+    color: #ffd700;
+    font-weight: 800;
+    margin-bottom: 4px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+  }
+
+  .section-btn {
+    width: 100%;
+    padding: 18px 22px;
+    font-family: inherit;
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #fff;
+    border: none;
+    border-radius: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    transition: transform 0.2s, box-shadow 0.25s, filter 0.2s;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.35);
+    position: relative;
+    overflow: hidden;
+    text-align: right;
+    line-height: 1.6;
+  }
+  .section-btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, transparent 30%, rgba(255,255,255,0.18) 50%, transparent 70%);
+    transform: translateX(-100%);
+    transition: transform 0.6s;
+  }
+  .section-btn:hover::before { transform: translateX(100%); }
+  .section-btn:hover { transform: translateY(-4px) scale(1.015); filter: brightness(1.1); }
+  .section-btn:active { transform: scale(0.97); }
+
+  .section-btn .icon {
+    font-size: 1.7rem;
+    flex-shrink: 0;
+  }
+  .section-btn .label { flex: 1; }
+  .section-btn .count {
+    font-size: 0.95rem;
+    background: rgba(0,0,0,0.28);
+    padding: 5px 14px;
+    border-radius: 30px;
+    font-weight: 700;
+    flex-shrink: 0;
+    border: 1px solid rgba(255,255,255,0.2);
+  }
+
+  /* رنگ بخش‌ها */
+  .c1 { background: linear-gradient(135deg, #e53935, #b71c1c); }
+  .c2 { background: linear-gradient(135deg, #fb8c00, #e65100); }
+  .c3 { background: linear-gradient(135deg, #43a047, #1b5e20); }
+  .c4 { background: linear-gradient(135deg, #1e88e5, #0d47a1); }
+  .c5 { background: linear-gradient(135deg, #8e24aa, #4a148c); }
+  .c6 { background: linear-gradient(135deg, #00897b, #004d40); }
+  .c-review { background: linear-gradient(135deg, #fdd835, #f9a825); color: #3e2723; }
+  .c-review .count { background: rgba(0,0,0,0.15); border-color: rgba(0,0,0,0.2); }
+
+  /* ===== صفحه کارت ===== */
+  #cardScreen {
+    width: 100%;
+    max-width: 900px;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    animation: fadeIn 0.5s ease;
+  }
+
+  .top-bar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .back-menu-btn {
+    background: linear-gradient(135deg, #546e7a, #263238);
+    color: #fff;
+    border: none;
+    border-radius: 14px;
+    padding: 13px 26px;
+    font-family: inherit;
+    font-size: 1.15rem;
+    font-weight: 800;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+    transition: transform 0.2s, filter 0.2s;
+  }
+  .back-menu-btn:hover { transform: translateY(-3px); filter: brightness(1.15); }
+
+  .progress-badge {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.25);
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #ffd700;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.3);
+  }
+
+  /* ===== کارت چرخان ===== */
+  .flashcard-wrapper {
+    width: 100%;
+    perspective: 1600px;
+    margin-bottom: 20px;
+  }
+
+  .flashcard {
+    width: 100%;
+    min-height: 360px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.75s cubic-bezier(0.4, 0.2, 0.2, 1);
+    cursor: pointer;
+  }
+  .flashcard.flipped { transform: rotateY(180deg); }
+
+  .card-face {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    border-radius: 26px;
+    padding: 36px 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.55);
+    border: 3px solid rgba(255,255,255,0.22);
+    overflow-y: auto;
+  }
+
+  .card-front {
+    background: linear-gradient(145deg, #1e3c72, #2a5298 60%, #1e3c72);
+    color: #fff;
+  }
+  .card-back {
+    background: linear-gradient(145deg, #f5f7fa, #e4ecf7);
+    color: #1a2a4a;
+    transform: rotateY(180deg);
+    border-color: rgba(30, 60, 114, 0.3);
+  }
+
+  .card-face .badge {
+    position: absolute;
+    top: 18px;
+    right: 22px;
+    font-size: 0.95rem;
+    font-weight: 800;
+    padding: 6px 16px;
+    border-radius: 30px;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: #ffd700;
+  }
+  .card-back .badge {
+    background: rgba(30, 60, 114, 0.12);
+    border-color: rgba(30, 60, 114, 0.3);
+    color: #1e3c72;
+  }
+
+  .card-face .question-text {
+    font-size: 1.55rem;
+    font-weight: 800;
+    line-height: 2;
+    max-width: 100%;
+    word-wrap: break-word;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.4);
+  }
+
+  .card-back .answer-text {
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 2.05;
+    max-width: 100%;
+    word-wrap: break-word;
+    color: #1a2a4a;
+  }
+
+  .tap-hint {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(255, 215, 0, 0.18);
+    border: 1.5px dashed #ffd700;
+    color: #ffd700;
+    font-size: 1.05rem;
+    font-weight: 800;
+    padding: 10px 24px;
+    border-radius: 30px;
+    white-space: nowrap;
+    animation: pulseHint 1.8s infinite;
+    pointer-events: none;
+  }
+  @keyframes pulseHint {
+    0%, 100% { opacity: 0.75; transform: translateX(-50%) scale(1); }
+    50% { opacity: 1; transform: translateX(-50%) scale(1.06); }
+  }
+  .tap-hint.hidden { display: none; }
+
+  /* ===== دکمه‌های ناوبری کارت ===== */
+  .nav-buttons {
+    display: flex;
+    gap: 16px;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .nav-btn {
+    flex: 1;
+    min-width: 160px;
+    max-width: 280px;
+    padding: 16px 20px;
+    font-family: inherit;
+    font-size: 1.2rem;
+    font-weight: 800;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: transform 0.2s, filter 0.2s, box-shadow 0.2s;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.4);
+    color: #fff;
+  }
+  .nav-btn:hover:not(:disabled) { transform: translateY(-3px); filter: brightness(1.15); }
+  .nav-btn:active:not(:disabled) { transform: scale(0.96); }
+  .nav-btn:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+    filter: grayscale(0.6);
+  }
+  .prev-btn { background: linear-gradient(135deg, #ff7043, #d84315); }
+  .next-btn { background: linear-gradient(135deg, #26a69a, #00695c); }
+
+  /* ===== مرور همه سوالات ===== */
+  #reviewScreen {
+    width: 100%;
+    max-width: 900px;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    animation: fadeIn 0.5s ease;
+  }
+  .review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .review-title {
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: #ffd700;
+  }
+  .review-card {
+    width: 100%;
+    background: linear-gradient(145deg, #1e3c72, #2a5298);
+    border-radius: 20px;
+    padding: 24px 26px;
+    border: 2px solid rgba(255,255,255,0.18);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.45);
+    text-align: right;
+    line-height: 2;
+  }
+  .review-card .q {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #ffd700;
+    margin-bottom: 10px;
+  }
+  .review-card .a {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #e8f4ff;
+    padding-top: 10px;
+    border-top: 1px dashed rgba(255,255,255,0.25);
+  }
+  .review-card .num {
+    display: inline-block;
+    background: #ffd700;
+    color: #1a1a2e;
+    font-weight: 900;
+    border-radius: 50%;
+    width: 34px;
+    height: 34px;
+    line-height: 34px;
+    text-align: center;
+    margin-left: 10px;
+    font-size: 1rem;
+  }
+
+  /* ===== اسکرول‌بار ===== */
+  ::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-track { background: rgba(255,255,255,0.05); border-radius: 10px; }
+  ::-webkit-scrollbar-thumb { background: linear-gradient(#ffd700, #ff8c00); border-radius: 10px; }
+
+  /* ===== ریسپانسیو ===== */
+  @media (max-width: 600px) {
+    .header h1 { font-size: 1.5rem; }
+    .header .teacher { font-size: 0.95rem; padding: 6px 12px; }
+    .section-btn { font-size: 1.05rem; padding: 14px 16px; }
+    .card-face { padding: 26px 18px; min-height: 320px; }
+    .card-face .question-text { font-size: 1.2rem; }
+    .card-back .answer-text { font-size: 1.1rem; }
+    .tap-hint { font-size: 0.9rem; padding: 8px 16px; }
+    .nav-btn { font-size: 1rem; padding: 13px 12px; min-width: 120px; }
+    .flashcard { min-height: 300px; }
+    .review-card { padding: 18px 16px; }
+    .review-card .q { font-size: 1.05rem; }
+    .review-card .a { font-size: 1rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== هدر ===== -->
+<div class="header"><h1> چالش کارت دین و زندگی دوازدهم مشترک
+  </h1><h1> درس دهم: تمدن جدید و مسئولیت ما  </h1>
+  <div class="teacher">✍️ تهیه و تنظیم: دبیر فاطمه ترکی — استان لرستان، شهرستان نورآباد</div>
+</div>
+
+<!-- ===== صفحه منو ===== -->
+<div id="menuScreen" style="display: flex;">
+  <div class="menu-title">✨ یک بخش را انتخاب کنید ✨</div>
+
+  <button class="section-btn c1" onclick="startSection(&#39;s1&#39;)">
+    <span class="icon">✅</span>
+    <span class="label">بخش ۱: صحیح / غلط</span>
+    <span class="count">۴ سوال</span>
+  </button>
+
+  <button class="section-btn c2" onclick="startSection(&#39;s2&#39;)">
+    <span class="icon">🔘</span>
+    <span class="label">بخش ۲: گزینه مناسب را انتخاب کنید</span>
+    <span class="count">۳ سوال</span>
+  </button>
+
+  <button class="section-btn c3" onclick="startSection(&#39;s3&#39;)">
+    <span class="icon">🔗</span>
+    <span class="label">بخش ۳: ارتباط مفاهیم</span>
+    <span class="count">۳ سوال</span>
+  </button>
+
+  <button class="section-btn c4" onclick="startSection(&#39;s4&#39;)">
+    <span class="icon">📖</span>
+    <span class="label">بخش ۴: اصطلاحات را تعریف کنید</span>
+    <span class="count">۱ سوال</span>
+  </button>
+
+  <button class="section-btn c5" onclick="startSection(&#39;s5&#39;)">
+    <span class="icon">✏️</span>
+    <span class="label">بخش ۵: پاسخ کوتاه به سوالات</span>
+    <span class="count">۳ سوال</span>
+  </button>
+
+  <button class="section-btn c6" onclick="startSection(&#39;s6&#39;)">
+    <span class="icon">📝</span>
+    <span class="label">بخش ۶: پاسخ تشریحی به سوالات</span>
+    <span class="count">۵ سوال</span>
+  </button>
+
+  <button class="section-btn c-review" onclick="startReview()">
+    <span class="icon">🔁</span>
+    <span class="label">مرور تمام سوالات</span>
+    <span class="count">۱۹ سوال</span>
+  </button>
+</div>
+
+<!-- ===== صفحه کارت ===== -->
+<div id="cardScreen" style="display: none;">
+  <div class="top-bar">
+    <button class="back-menu-btn" onclick="backToMenu()">⬅ بازگشت به منو</button>
+    <div class="progress-badge" id="progressBadge">سوال ۱ از ۳</div>
+  </div>
+
+  <div class="flashcard-wrapper">
+    <div class="flashcard" id="flashcard" onclick="flipCard()">
+      <div class="card-face card-front">
+        <div class="badge" id="frontBadge">بخش ۳: ارتباط مفاهیم</div>
+        <div class="question-text" id="questionText">ارتباط مفهوم «بی‌قید و بندی در استفاده از منابع» را با کدام گزینه کشف می‌کنید؟
+الف) رشد سریع علم
+ب) نابودی طبیعت
+ج) توجه به قانون</div>
+        <div class="tap-hint" id="tapHint">👆 برای دیدن پاسخ ضربه بزنید</div>
+      </div>
+      <div class="card-face card-back">
+        <div class="badge">پاسخ</div>
+        <div class="answer-text" id="answerText">نابودی طبیعت</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="nav-buttons">
+    <button class="nav-btn prev-btn" id="prevBtn" onclick="prevCard()" disabled="">⬅ سوال قبلی</button>
+    <button class="nav-btn next-btn" id="nextBtn" onclick="nextCard()">سوال بعدی ➡</button>
+  </div>
+</div>
+
+<!-- ===== صفحه مرور همه ===== -->
+<div id="reviewScreen" style="display: none;">
+  <div class="review-header">
+    <button class="back-menu-btn" onclick="backToMenu()">⬅ بازگشت به منو</button>
+    <div class="review-title">🔁 مرور تمام سوالات (۱۹ سوال)</div>
+  </div>
+  <div id="reviewList" style="width:100%; display:flex; flex-direction:column; gap:14px;"></div>
+</div>
+
+<script>
+/* ============================================================
+   داده‌های سوالات — دقیقاً مطابق فایل، بدون حذف یا ادغام
+   ============================================================ */
+const sections = {
+  s1: {
+    title: 'بخش ۱: صحیح / غلط',
+    cards: [
+      {
+        q: 'رشد سریع علم و مصرف‌زدگی، هر دو از پیامدهای منفی تمدن جدید است. (ص / غ)',
+        a: 'غلط'
+      },
+      {
+        q: 'نگاه مادی تمدن جدید به انسان بیشترین آسیب را به نهاد خانواده وارد کرده است. (ص / غ)',
+        a: 'صحیح'
+      },
+      {
+        q: 'غسل تعمید، از اعتقادات درست دین مسیحیت است. (ص / غ)',
+        a: 'غلط'
+      },
+      {
+        q: 'توجه به قانون و مشارکت مردم در تشکیل حکومت، از آثار مثبت تمدن جدید در حوزه عدل و قسط است. (ص / غ)',
+        a: 'صحیح'
+      }
+    ]
+  },
+  s2: {
+    title: 'بخش ۲: گزینه مناسب را انتخاب کنید',
+    cards: [
+      {
+        q: 'اساس شکل‌گیری نظام‌های سیاسی جدید تمدن غرب چیست؟\n۱) قدرت سرمایه‌داران و نفع‌طلبی فزاینده آن\n۲) حق تعیین سرنوشت و دخالت مردم در امور خود',
+        a: 'قدرت سرمایه‌داران و نفع‌طلبی فزاینده آن'
+      },
+      {
+        q: 'نتیجه مشارکت مردم در سرنوشت خود در کدام گزینه بیان شده است؟\n۱) شکل‌گیری نظام‌های سیاسی جدید\n۲) برخی از حکومت‌های استبدادی و موروثی از صحنه خارج شدند',
+        a: 'برخی از حکومت‌های استبدادی و موروثی از صحنه خارج شدند'
+      },
+      {
+        q: 'استخراج معادن، مهار کردن آب‌ها با سدهای بزرگ مربوط به کدام‌یک از آثار تمدن جدید می‌باشد؟\n۱) رشد سریع علم\n۲) توانایی بهره‌مندی بیشتر از طبیعت',
+        a: 'توانایی بهره‌مندی بیشتر از طبیعت'
+      }
+    ]
+  },
+  s3: {
+    title: 'بخش ۳: ارتباط مفاهیم',
+    cards: [
+      {
+        q: 'ارتباط مفهوم «بی‌قید و بندی در استفاده از منابع» را با کدام گزینه کشف می‌کنید؟\nالف) رشد سریع علم\nب) نابودی طبیعت\nج) توجه به قانون',
+        a: 'نابودی طبیعت'
+      },
+      {
+        q: 'ارتباط مفهوم «به رسمیت شناختن حقوق کارگران» را با کدام گزینه کشف می‌کنید؟\nالف) رشد سریع علم\nب) نابودی طبیعت\nج) توجه به قانون',
+        a: 'توجه به قانون'
+      },
+      {
+        q: 'ارتباط مفهوم «نظریات و کشفیات جدید در علوم مختلف» را با کدام گزینه کشف می‌کنید؟\nالف) رشد سریع علم\nب) نابودی طبیعت\nج) توجه به قانون',
+        a: 'رشد سریع علم'
+      }
+    ]
+  },
+  s4: {
+    title: 'بخش ۴: اصطلاحات را تعریف کنید',
+    cards: [
+      {
+        q: 'اصطلاح «خانواده گسترده» را تعریف کنید.',
+        a: 'یعنی خانواده‌ای که علاوه بر پدر و مادر، شامل اقوام و خویشان می‌باشد.'
+      }
+    ]
+  },
+  s5: {
+    title: 'بخش ۵: پاسخ کوتاه به سوالات',
+    cards: [
+      {
+        q: 'زمینه‌های پیدایش تمدن جدید اروپا را بنویسید.',
+        a: 'وجود کلیسا و تعالیم تحریف‌شده — بهره‌گیری از تجربیات سایر تمدن‌ها'
+      },
+      {
+        q: 'برخی از تعالیم تحریف‌شده کلیسا درباره ازدواج را بنویسید.',
+        a: 'پس از ازدواج امکان جدایی زن و شوهر نیست، زن حق مالکیت ندارد، باید نام خانوادگی زن به نام خانوادگی شوهر تغییر یابد، کشیش‌ها حق ازدواج نداشتند.'
+      },
+      {
+        q: 'تمدن دوم اروپا به چه عنوانی مشهور شد؟ و با چه تحولی آغاز گردید؟',
+        a: 'به تمدن دوره قرون وسطی معروف شد — با کنارگذاشتن اعتقادات باستانی و بت‌پرستی و روی آوردن به مسیحیت آغاز شد.'
+      }
+    ]
+  },
+  s6: {
+    title: 'بخش ۶: پاسخ تشریحی به سوالات',
+    cards: [
+      {
+        q: 'استدلال مبلغان مسیحی برای انجام غسل تعمید را بنویسید.',
+        a: 'مسیحیان معتقد بودند که آدم در بهشت اولیه مرتکب گناه شده است و این گناه به فرزندان آدم نیز سرایت کرده است و هر کسی با گناه اولیه به دنیا می‌آید. بنابراین هر کودکی پس از تولد باید غسل ویژه‌ای (غسل تعمید) داده شود تا از آن گناه پاک گردد.'
+      },
+      {
+        q: 'از آثار مثبت تمدن جدید «رشد سریع علم» را توضیح دهید (با ذکر مثال).',
+        a: 'تولید علم در قرون اخیر جهشی فوق‌العاده داشته است، به طوری که دوران جدید را می‌توان دوران علم نامید. اختراع صنعت چاپ، کشف الکتریسیته، ساخت ماشین، اختراع وسایل ارتباطی مانند: تلفن، رادیو، تلویزیون و... زندگی در جهان امروز را متحول کرده است.'
+      },
+      {
+        q: 'چه ارتباطی بین «علم‌زدگی» و تخریب «محیط زیست» وجود دارد؟ توضیح دهید.',
+        a: 'افزایش توان علمی و دستیابی او به ابزارهای نوین، توانایی او برای بهره‌برداری از منابع طبیعی را به سرعت افزایش داد و به تخریب محیط زیست انجامید. در تمدن جدید زمین منبعی سرشار از ثروت است که بشر هیچ قید و بندی و محدودیتی برای استفاده از آن ندارد.'
+      },
+      {
+        q: 'اعتقادات ساختگی رهبران کلیسا، چه نتایجی را برای تمدن اروپا به همراه داشت؟ بیان کنید.',
+        a: 'این آیین‌ها و اعتقادات به تدریج اروپا را با فساد، عقب‌ماندگی و مشکلات دیگر دست به گریبان کرد. برخی از رهبران روشنفکر کلیسا و بسیاری از دانشمندان به دنبال چاره برآمدند و برای رسیدن به راه‌حل مناسب به مطالعه و تحقیق دست زدند.'
+      },
+      {
+        q: 'جدی‌ترین آسیبی که مصرف‌زدگی بر رشد و تعالی انسان دارد چیست؟ توضیح دهید.',
+        a: 'جدی‌ترین آسیب مصرف‌زدگی، تغییر الگوی زندگی و دل‌مشغولی دائمی مردم به کالاهای گوناگونی است که همه روزه وارد بازار می‌گردد و اذهان و افکار را به خود مشغول می‌کند و در نتیجه انسان را از اساسی‌ترین نیاز خود یعنی پرورش و تکامل بعد معنوی و متعالی خویش غافل می‌سازد.'
+      }
+    ]
+  }
+};
+
+/* ============================================================
+   وضعیت فعلی
+   ============================================================ */
+let currentSection = null;
+let currentIndex = 0;
+let currentCards = [];
+
+/* ============================================================
+   صدای ساده با Web Audio API
+   ============================================================ */
+let audioCtx = null;
+function playSound(type) {
+  try {
+    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.connect(gain);
+    gain.connect(audioCtx.destination);
+    const now = audioCtx.currentTime;
+
+    if (type === 'click') {
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(600, now);
+      osc.frequency.exponentialRampToValueAtTime(900, now + 0.08);
+      gain.gain.setValueAtTime(0.12, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.12);
+      osc.start(now);
+      osc.stop(now + 0.13);
+    } else if (type === 'flip') {
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(400, now);
+      osc.frequency.exponentialRampToValueAtTime(700, now + 0.1);
+      gain.gain.setValueAtTime(0.1, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.15);
+      osc.start(now);
+      osc.stop(now + 0.16);
+    } else if (type === 'nav') {
+      osc.type = 'square';
+      osc.frequency.setValueAtTime(520, now);
+      osc.frequency.exponentialRampToValueAtTime(380, now + 0.09);
+      gain.gain.setValueAtTime(0.08, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.13);
+      osc.start(now);
+      osc.stop(now + 0.14);
+    }
+  } catch (e) { /* بی‌صدا */ }
+}
+
+/* ============================================================
+   توابع منو
+   ============================================================ */
+function startSection(key) {
+  playSound('click');
+  currentSection = key;
+  currentCards = sections[key].cards;
+  currentIndex = 0;
+  document.getElementById('menuScreen').style.display = 'none';
+  document.getElementById('reviewScreen').style.display = 'none';
+  document.getElementById('cardScreen').style.display = 'flex';
+  showCard();
+}
+
+function backToMenu() {
+  playSound('click');
+  document.getElementById('cardScreen').style.display = 'none';
+  document.getElementById('reviewScreen').style.display = 'none';
+  document.getElementById('menuScreen').style.display = 'flex';
+  document.getElementById('flashcard').classList.remove('flipped');
+}
+
+/* ============================================================
+   نمایش کارت
+   ============================================================ */
+function showCard() {
+  const card = currentCards[currentIndex];
+  const fc = document.getElementById('flashcard');
+  fc.classList.remove('flipped');
+
+  document.getElementById('questionText').textContent = card.q;
+  document.getElementById('answerText').textContent = card.a;
+  document.getElementById('frontBadge').textContent = sections[currentSection].title;
+  document.getElementById('progressBadge').textContent =
+    'سوال ' + toPersian(currentIndex + 1) + ' از ' + toPersian(currentCards.length);
+
+  // پنهان کردن hint بعد از برگشت به سوال
+  document.getElementById('tapHint').classList.remove('hidden');
+
+  document.getElementById('prevBtn').disabled = (currentIndex === 0);
+  document.getElementById('nextBtn').disabled = (currentIndex === currentCards.length - 1);
+}
+
+function flipCard() {
+  playSound('flip');
+  const fc = document.getElementById('flashcard');
+  fc.classList.toggle('flipped');
+  document.getElementById('tapHint').classList.add('hidden');
+}
+
+function nextCard() {
+  if (currentIndex < currentCards.length - 1) {
+    playSound('nav');
+    currentIndex++;
+    showCard();
+  }
+}
+
+function prevCard() {
+  if (currentIndex > 0) {
+    playSound('nav');
+    currentIndex--;
+    showCard();
+  }
+}
+
+/* ============================================================
+   مرور تمام سوالات
+   ============================================================ */
+function startReview() {
+  playSound('click');
+  document.getElementById('menuScreen').style.display = 'none';
+  document.getElementById('cardScreen').style.display = 'none';
+  document.getElementById('reviewScreen').style.display = 'flex';
+
+  const list = document.getElementById('reviewList');
+  list.innerHTML = '';
+  let counter = 0;
+
+  // ترتیب بخش‌ها
+  const order = ['s1', 's2', 's3', 's4', 's5', 's6'];
+  order.forEach(key => {
+    const sec = sections[key];
+    const secTitle = document.createElement('div');
+    secTitle.style.cssText = 'font-size:1.25rem; font-weight:900; color:#ffd700; margin-top:12px; padding:8px 4px; border-bottom:2px solid rgba(255,215,0,0.35);';
+    secTitle.textContent = sec.title;
+    list.appendChild(secTitle);
+
+    sec.cards.forEach(card => {
+      counter++;
+      const div = document.createElement('div');
+      div.className = 'review-card';
+      div.innerHTML = `
+        <div class="q"><span class="num">${toPersian(counter)}</span>${escapeHtml(card.q)}</div>
+        <div class="a">✅ ${escapeHtml(card.a)}</div>
+      `;
+      list.appendChild(div);
+    });
+  });
+}
+
+/* ============================================================
+   ابزارها
+   ============================================================ */
+function toPersian(num) {
+  const digits = '۰۱۲۳۴۵۶۷۸۹';
+  return String(num).replace(/\d/g, d => digits[d]);
+}
+
+function escapeHtml(text) {
+  const div = document.createElement('div');
+  div.textContent = text;
+  return div.innerHTML.replace(/\n/g, '<br>');
+}
+
+/* ============================================================
+   پشتیبانی از کیبورد
+   ============================================================ */
+document.addEventListener('keydown', (e) => {
+  const cardScreen = document.getElementById('cardScreen');
+  if (cardScreen.style.display !== 'flex') return;
+
+  if (e.key === 'ArrowLeft') {
+    // در RTL، فلش چپ = بعدی
+    nextCard();
+  } else if (e.key === 'ArrowRight') {
+    prevCard();
+  } else if (e.key === ' ' || e.key === 'Enter') {
+    e.preventDefault();
+    flipCard();
+  } else if (e.key === 'Escape') {
+    backToMenu();
+  }
+});
+</script>
+
+</body></html>

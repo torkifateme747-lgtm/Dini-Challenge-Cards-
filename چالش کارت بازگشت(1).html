@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<!-- saved from url=(0063)file:///C:/Users/amirali/Downloads/online_viewer_net%20(51).htm -->
+<html lang="fa" dir="rtl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فلش کارت درس بازگشت | دین و زندگی دوازدهم</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Vazirmatn', 'Tahoma', 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(145deg, #1e2b3a 0%, #0f1a24 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* decorative elements */
+        body::before {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(255,215,0,0.15) 0%, transparent 70%);
+            top: 10%;
+            left: 5%;
+            border-radius: 50%;
+            z-index: 0;
+        }
+
+        body::after {
+            content: '';
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255,140,0,0.1) 0%, transparent 70%);
+            bottom: 5%;
+            right: 10%;
+            border-radius: 50%;
+            z-index: 0;
+        }
+
+        .app-container {
+            width: 100%;
+            max-width: 1100px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: 50px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.7), 0 0 0 2px rgba(255, 215, 0, 0.2) inset;
+            padding: 30px 25px 40px;
+            position: relative;
+            z-index: 1;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 2px dashed rgba(255, 215, 0, 0.5);
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: #ffd966;
+            text-shadow: 0 0 15px #ffb347, 0 5px 20px #000000;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .header .subtitle {
+            font-size: 1.2rem;
+            color: #e0e0e0;
+            background: rgba(0, 0, 0, 0.3);
+            display: inline-block;
+            padding: 5px 25px;
+            border-radius: 40px;
+            border: 1px solid #ffb347;
+        }
+
+        .header .teacher-info {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #fff8e7;
+            margin-top: 12px;
+            background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.2), transparent);
+            padding: 8px 15px;
+            border-radius: 30px;
+        }
+
+        .header .teacher-info span {
+            color: #ffd966;
+            font-weight: 900;
+        }
+
+        /* Buttons menu (column) */
+        .menu-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin-bottom: 35px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .menu-btn {
+            padding: 16px 22px;
+            border: none;
+            border-radius: 60px;
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: #1a1a1a;
+            background: linear-gradient(135deg, #ffd966, #ffb347);
+            box-shadow: 0 8px 0 #b36b00, 0 10px 20px rgba(0,0,0,0.4);
+            cursor: pointer;
+            transition: all 0.1s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            letter-spacing: 0.5px;
+            position: relative;
+            border: 1px solid #ffe69b;
+        }
+
+        .menu-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 11px 0 #b36b00, 0 15px 25px rgba(0,0,0,0.5);
+            background: linear-gradient(135deg, #ffe28c, #ffb84d);
+        }
+
+        .menu-btn:active {
+            transform: translateY(5px);
+            box-shadow: 0 3px 0 #b36b00, 0 8px 15px rgba(0,0,0,0.4);
+        }
+
+        .menu-btn .icon {
+            font-size: 1.8rem;
+        }
+
+        /* رنگ‌های متنوع برای دکمه‌ها */
+        .menu-btn:nth-child(1) { background: linear-gradient(135deg, #ffb3ba, #ff8a9f); box-shadow: 0 8px 0 #b34d62; }
+        .menu-btn:nth-child(2) { background: linear-gradient(135deg, #bae1ff, #7fc4ff); box-shadow: 0 8px 0 #3a7bb5; }
+        .menu-btn:nth-child(3) { background: linear-gradient(135deg, #baffc9, #6ee7a0); box-shadow: 0 8px 0 #2f8f5e; }
+        .menu-btn:nth-child(4) { background: linear-gradient(135deg, #ffffba, #ffe066); box-shadow: 0 8px 0 #b3a100; }
+        .menu-btn:nth-child(5) { background: linear-gradient(135deg, #e0bbff, #b388ff); box-shadow: 0 8px 0 #6a3fa0; }
+        .menu-btn:nth-child(6) { background: linear-gradient(135deg, #ffccb3, #ff9f6e); box-shadow: 0 8px 0 #b35e2e; }
+        .menu-btn:nth-child(7) { background: linear-gradient(135deg, #b3e5fc, #4fc3f7); box-shadow: 0 8px 0 #1976d2; }
+
+        .menu-btn:hover { filter: brightness(1.1); }
+        .menu-btn:active { transform: translateY(5px); box-shadow: 0 3px 0 inherit; }
+
+        /* Review button (special) */
+        .review-btn {
+            background: linear-gradient(135deg, #9c27b0, #e91e63) !important;
+            box-shadow: 0 8px 0 #6a1b4d, 0 10px 20px rgba(0,0,0,0.4) !important;
+            color: white !important;
+            border: 1px solid #f3a6ff !important;
+            margin-top: 10px;
+        }
+        .review-btn:hover { filter: brightness(1.2); }
+
+        /* Flashcard area */
+        .flashcard-area {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin-top: 20px;
+            animation: fadeIn 0.4s ease;
+        }
+
+        .flashcard-area.active {
+            display: flex;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        /* Header inside flashcard */
+        .card-header {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding: 0 10px;
+        }
+
+        .back-to-menu {
+            background: #d32f2f;
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 40px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 6px 0 #8b1e1e, 0 8px 15px rgba(0,0,0,0.3);
+            transition: 0.1s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .back-to-menu:active {
+            transform: translateY(4px);
+            box-shadow: 0 2px 0 #8b1e1e, 0 5px 10px rgba(0,0,0,0.3);
+        }
+
+        .progress-indicator {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #ffd966;
+            background: rgba(0,0,0,0.5);
+            padding: 8px 25px;
+            border-radius: 30px;
+            border: 1px solid #ffb347;
+        }
+
+        /* Card flip container */
+        .card-container {
+            width: 100%;
+            max-width: 750px;
+            height: 420px;
+            perspective: 1500px;
+            margin: 10px auto 20px;
+            cursor: pointer;
+        }
+
+        .card {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+            transform-style: preserve-3d;
+            border-radius: 40px;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.8), 0 0 0 3px rgba(255,215,0,0.3);
+        }
+
+        .card.flipped {
+            transform: rotateY(180deg);
+        }
+
+        .card-front, .card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+            border-radius: 40px;
+            padding: 35px 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            box-shadow: inset 0 0 40px rgba(0,0,0,0.2);
+        }
+
+        .card-front {
+            background: linear-gradient(135deg, #1e3c5c, #0e1e2b);
+            border: 3px solid #ffd966;
+            color: #fff8e7;
+        }
+
+        .card-back {
+            background: linear-gradient(135deg, #f5e6d3, #fff3e0);
+            border: 3px solid #ffb347;
+            color: #1a1a1a;
+            transform: rotateY(180deg);
+            overflow-y: auto;
+        }
+
+        .card-front .question-text {
+            font-size: 1.8rem;
+            font-weight: 800;
+            line-height: 1.6;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+            margin-bottom: 30px;
+            padding: 0 10px;
+            max-height: 250px;
+            overflow-y: auto;
+        }
+
+        .card-back .answer-text {
+            font-size: 1.6rem;
+            font-weight: 600;
+            line-height: 1.7;
+            color: #2d2d2d;
+            padding: 5px 10px;
+            max-height: 280px;
+            overflow-y: auto;
+            text-align: right;
+            width: 100%;
+        }
+
+        /* tap to see answer */
+        .tap-hint {
+            position: absolute;
+            bottom: 25px;
+            background: rgba(255, 215, 0, 0.9);
+            color: #1a1a1a;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+            animation: pulse 1.5s infinite;
+            border: 2px solid white;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.07); }
+            100% { transform: scale(1); }
+        }
+
+        /* navigation inside flashcard */
+        .nav-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+            margin-top: 10px;
+        }
+
+        .nav-btn {
+            background: linear-gradient(135deg, #ffb347, #ff8c00);
+            border: none;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #1a1a1a;
+            cursor: pointer;
+            box-shadow: 0 6px 0 #b35e00, 0 8px 20px rgba(0,0,0,0.4);
+            transition: 0.1s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border: 1px solid #ffe28c;
+        }
+
+        .nav-btn:active {
+            transform: translateY(4px);
+            box-shadow: 0 2px 0 #b35e00, 0 5px 12px rgba(0,0,0,0.4);
+        }
+
+        .nav-btn:disabled {
+            opacity: 0.4;
+            transform: none;
+            box-shadow: 0 6px 0 #7a4a00, 0 8px 20px rgba(0,0,0,0.3);
+            cursor: not-allowed;
+            filter: grayscale(0.6);
+        }
+
+        /* scrollbar for card content */
+        .card-front .question-text::-webkit-scrollbar,
+        .card-back .answer-text::-webkit-scrollbar {
+            width: 6px;
+        }
+        .card-front .question-text::-webkit-scrollbar-track,
+        .card-back .answer-text::-webkit-scrollbar-track {
+            background: rgba(0,0,0,0.1);
+            border-radius: 10px;
+        }
+        .card-front .question-text::-webkit-scrollbar-thumb,
+        .card-back .answer-text::-webkit-scrollbar-thumb {
+            background: #ffb347;
+            border-radius: 10px;
+        }
+
+        /* responsive */
+        @media (max-width: 700px) {
+            .app-container { padding: 20px 15px 30px; }
+            .header h1 { font-size: 1.9rem; }
+            .header .subtitle { font-size: 1rem; }
+            .header .teacher-info { font-size: 1rem; }
+            .menu-btn { font-size: 1.1rem; padding: 14px 18px; }
+            .card-container { height: 460px; }
+            .card-front .question-text { font-size: 1.4rem; }
+            .card-back .answer-text { font-size: 1.3rem; }
+            .nav-btn { padding: 12px 25px; font-size: 1.1rem; }
+            .back-to-menu { padding: 10px 18px; font-size: 1rem; }
+            .progress-indicator { font-size: 1rem; padding: 6px 15px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <div class="header"><h1>چالش کارت
+            </h1><h1> درس هفتم بازگشت</h1>
+            <div class="subtitle">دین و زندگی پایه دوازدهم مشترک</div>
+            <div class="teacher-info">تهیه و تنظیم کننده: دبیر <span>فاطمه ترکی</span> — استان لرستان - نورآباد</div>
+        </div>
+
+        <!-- Menu buttons (column) -->
+        <div class="menu-buttons" id="menuButtons" style="display: flex;">
+            <!-- 1. تدبر در آیات / احادیث -->
+            <button class="menu-btn" data-section="0" onclick="openSection(0, &#39;تدبر در آیات / احادیث&#39;)">
+                <span class="icon">📜</span> تدبر در آیات / احادیث
+            </button>
+            <!-- 2. گزینه صحیح و غلط -->
+            <button class="menu-btn" data-section="1" onclick="openSection(1, &#39;گزینه صحیح و غلط&#39;)">
+                <span class="icon">✅</span> گزینه صحیح / غلط
+            </button>
+            <!-- 3. ارتباط مفاهیم -->
+            <button class="menu-btn" data-section="2" onclick="openSection(2, &#39;ارتباط مفاهیم&#39;)">
+                <span class="icon">🔗</span> ارتباط مفاهیم
+            </button>
+            <!-- 4. اصطلاحات را تعریف کنید -->
+            <button class="menu-btn" data-section="3" onclick="openSection(3, &#39;اصطلاحات را تعریف کنید&#39;)">
+                <span class="icon">📚</span> اصطلاحات را تعریف کنید
+            </button>
+            <!-- 5. پاسخ کوتاه به سوالات -->
+            <button class="menu-btn" data-section="4" onclick="openSection(4, &#39;پاسخ کوتاه به سوالات&#39;)">
+                <span class="icon">✏️</span> پاسخ کوتاه به سوالات
+            </button>
+            <!-- 6. پاسخ تشریحی به سوالات -->
+            <button class="menu-btn" data-section="5" onclick="openSection(5, &#39;پاسخ تشریحی به سوالات&#39;)">
+                <span class="icon">📝</span> پاسخ تشریحی به سوالات
+            </button>
+            <!-- 7. مرور تمام سوالات (Review all) -->
+            <button class="menu-btn review-btn" onclick="openReviewAll()">
+                <span class="icon">🔄</span> مرور تمام سوالات
+            </button>
+        </div>
+
+        <!-- Flashcard area (hidden by default) -->
+        <div class="flashcard-area" id="flashcardArea">
+            <div class="card-header">
+                <button class="back-to-menu" onclick="backToMenu()">🔙 بازگشت به منو</button>
+                <div class="progress-indicator" id="progressIndicator">4 / 4</div>
+            </div>
+
+            <div class="card-container" id="cardContainer">
+                <div class="card" id="flashcard">
+                    <!-- Front: Question -->
+                    <div class="card-front">
+                        <div class="question-text" id="questionText">بعضی می‌گویند در جوانی گناه می‌کنند و بعد از فرصت توبه استفاده می‌کنند و خدا قبول می‌کند. آیا این عقیده صحیح است؟</div>
+                        <div class="tap-hint">👆 برای دیدن پاسخ ضربه بزنید</div>
+                    </div>
+                    <!-- Back: Answer -->
+                    <div class="card-back">
+                        <div class="answer-text" id="answerText">درست است که هر وقت برگردیم خدا قبولمان می‌کند اما اگر انسان غرق گناه شود دیگر معلوم نیست که میل به توبه پیدا کند شاید گناه به قدری بر روحش غلبه کند که هیچ وقت قلبش از گناه پشیمان نشود و وقتی پشیمانی قلبی نباشد توبه‌ای صورت نگرفته است.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-buttons">
+                <button class="nav-btn" id="prevBtn" onclick="prevCard()">◀ قبلی</button>
+                <button class="nav-btn" id="nextBtn" onclick="nextCard()" disabled="">بعدی ▶</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ------------- DATA -------------
+        // Sections: each section has a title and an array of {q, a}
+        const sections = [
+            {
+                title: "تدبر در آیات / احادیث",
+                cards: [
+                    { 
+                        q: "حدیث شریف «التَّائُب مِنَ الذَّنْبِ کَمَنْ لا ذَنْبَ لَهُ» به چه موضوعی درباره توبه اشاره دارد؟", 
+                        a: "پیرایش یا تخلیه انسان از گناه با توبه" 
+                    },
+                    { 
+                        q: "آیه شریفه «إِنَّ اللّهَ یُحِبُّ التَّوّابینَ وَ یُحِبُّ الْمُتَطَهِّرینَ» (خداوند کسانی را که زیاد توبه می‌کنند، دوست دارد و پاکیزگان را دوست دارد) به کدام نکته درباره توبه اشاره دارد؟", 
+                        a: "تکرار توبه واقعی موجب محبوب شدن انسان نزد خداوند می‌شود." 
+                    },
+                    { 
+                        q: "طبق فرمایش رسول خدا(ص)، کسی که از گناه توبه کرده باشد مانند چه کسی است؟", 
+                        a: "مانند کسی است که هیچ گناهی نکرده است." 
+                    }
+                ]
+            },
+            {
+                title: "گزینه صحیح و غلط",
+                cards: [
+                    { 
+                        q: "دوره جوانی دوره کم شدن انعطاف و تثبیت خوی و خصلت‌ها است. (ص / غ)", 
+                        a: "غلط" 
+                    },
+                    { 
+                        q: "در توبه همیشه باز است و همواره توفیق توبه برای انسان‌ها میسر است. (ص / غ)", 
+                        a: "غلط" 
+                    },
+                    { 
+                        q: "اگر کسی بعد از توبه کردن دوباره گناه کند باز هم می‌تواند توبه کند. (ص / غ)", 
+                        a: "صحیح" 
+                    },
+                    { 
+                        q: "در توبه خوددانی انسان علیه خود عالی او انقلاب می‌کند. (ص / غ)", 
+                        a: "غلط" 
+                    }
+                ]
+            },
+            {
+                title: "ارتباط مفاهیم",
+                cards: [
+                    { 
+                        q: "ارتباط مفهوم «خارج کردن گناهان از قلب و شستشوی آن» را با کدام گزینه کشف می‌کنید؟ (الف) امر به معروف و نهی از منکر (ب) تخلیه یا پیرایش (ج) توبه در مورد نیکوکاران (د) تسویف", 
+                        a: "تخلیه یا پیرایش" 
+                    },
+                    { 
+                        q: "ارتباط مفهوم «بازگشت از گناه به سوی خداوند» را با کدام گزینه کشف می‌کنید؟ (الف) امر به معروف و نهی از منکر (ب) تخلیه یا پیرایش (ج) توبه در مورد نیکوکاران (د) تسویف", 
+                        a: "توبه در مورد نیکوکاران" 
+                    },
+                    { 
+                        q: "ارتباط مفهوم «امروز و فردا کردن و کار امروز را به فردا انداختن» را با کدام گزینه کشف می‌کنید؟ (الف) امر به معروف و نهی از منکر (ب) تخلیه یا پیرایش (ج) توبه در مورد نیکوکاران (د) تسویف", 
+                        a: "تسویف" 
+                    },
+                    { 
+                        q: "ارتباط مفهوم «مهمترین راه اصلاح و معالجه جامعه از انحراف» را با کدام گزینه کشف می‌کنید؟ (الف) امر به معروف و نهی از منکر (ب) تخلیه یا پیرایش (ج) توبه در مورد نیکوکاران (د) تسویف", 
+                        a: "امر به معروف و نهی از منکر" 
+                    }
+                ]
+            },
+            {
+                title: "اصطلاحات را تعریف کنید",
+                cards: [
+                    { 
+                        q: "توبه در اصطلاح دینی را تعریف کنید.", 
+                        a: "توبه در اصطلاح دینی به معنای بازگشت از گناه به سوی خداوند و قرار گرفتن در دامن عفو و غفران اوست." 
+                    },
+                    { 
+                        q: "توبه اجتماعی را تعریف کنید.", 
+                        a: "اگر جامعه‌ای در برخی از ابعاد از مسیر توحید و اطاعت از خداوند خارج شود، نیازمند بازگشت به مسیر توحید و اصلاح، یعنی نیازمند توحید اجتماعی است." 
+                    }
+                ]
+            },
+            {
+                title: "پاسخ کوتاه به سوالات",
+                cards: [
+                    { 
+                        q: "مراحل تکمیلی توبه را نام ببرید.", 
+                        a: "التزام در جهت دوری از گناه، جبران حقوق الهی" 
+                    },
+                    { 
+                        q: "حقیقت توبه چیست؟", 
+                        a: "بازگشت از گناه به سوی خدا و قرار گرفتن در دامن عفو و غفران اوست." 
+                    },
+                    { 
+                        q: "مهمترین حق خداوند بر بندگان چیست؟", 
+                        a: "حق اطاعت و بندگی اوست." 
+                    }
+                ]
+            },
+            {
+                title: "پاسخ تشریحی به سوالات",
+                cards: [
+                    { 
+                        q: "اگر کسی حقوق مادی یا معنوی مردم را ضایع کرده و به آنها دسترسی ندارد باید چه کار کند؟", 
+                        a: "اگر به آنان دسترسی ندارد به نیابت از آنان صدقه دهد و برایشان دعای خیر و طلب آمرزش نماید." 
+                    },
+                    { 
+                        q: "خداوند به حضرت داود علیه السلام نسبت به اشتیاقش در مورد توبه‌کنندگان چه فرمود؟", 
+                        a: "یا داود اگر آنان که از من روی گردانده‌اند می‌دانستند که چگونه انتظار آنها را می‌کشم و شوق بازگشتشان را دارم بدون شک از شوق آمدن به سوی من جان می‌دادند و بند بند وجودشان از محبت من از هم می‌گسست." 
+                    },
+                    { 
+                        q: "در چه صورت توبه انجام شده و گناه بخشیده می‌شود؟ (طبق فرمایش امام باقر(ع))", 
+                        a: "همین که انسان بعد از انجام گناه در دل احساس پشیمانی کند و زبان حالش این باشد که چقدر بد شد چرا به فرمان خدا بی‌توجهی کردم دیگر این کار را انجام نمی‌دهم، توبه انجام شده و گناه بخشیده می‌شود. امام باقر(ع) می‌فرماید: برای توبه کردن پشیمانی کافی است." 
+                    },
+                    { 
+                        q: "بعضی می‌گویند در جوانی گناه می‌کنند و بعد از فرصت توبه استفاده می‌کنند و خدا قبول می‌کند. آیا این عقیده صحیح است؟", 
+                        a: "درست است که هر وقت برگردیم خدا قبولمان می‌کند اما اگر انسان غرق گناه شود دیگر معلوم نیست که میل به توبه پیدا کند شاید گناه به قدری بر روحش غلبه کند که هیچ وقت قلبش از گناه پشیمان نشود و وقتی پشیمانی قلبی نباشد توبه‌ای صورت نگرفته است." 
+                    }
+                ]
+            }
+        ];
+
+        // ------------- STATE -------------
+        let currentCards = [];          // array of cards for current session
+        let currentIndex = 0;
+        let currentSectionTitle = "";
+        let isReviewAll = false;        // flag for review all
+        let audioCtx = null;            // for sound
+
+        // DOM elements
+        const flashcardArea = document.getElementById('flashcardArea');
+        const menuButtons = document.getElementById('menuButtons');
+        const flashcard = document.getElementById('flashcard');
+        const questionText = document.getElementById('questionText');
+        const answerText = document.getElementById('answerText');
+        const progressIndicator = document.getElementById('progressIndicator');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+
+        // ------------- SOUND (simple beep) -------------
+        function playClickSound() {
+            try {
+                if (!audioCtx) {
+                    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+                }
+                if (audioCtx.state === 'suspended') {
+                    audioCtx.resume();
+                }
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'sine';
+                osc.frequency.value = 800;
+                gain.gain.value = 0.1;
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + 0.08);
+            } catch (e) { /* silent */ }
+        }
+
+        function playFlipSound() {
+            try {
+                if (!audioCtx) {
+                    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+                }
+                if (audioCtx.state === 'suspended') {
+                    audioCtx.resume();
+                }
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'triangle';
+                osc.frequency.value = 500;
+                gain.gain.value = 0.12;
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.frequency.exponentialRampToValueAtTime(900, audioCtx.currentTime + 0.12);
+                osc.stop(audioCtx.currentTime + 0.12);
+            } catch (e) { /* silent */ }
+        }
+
+        // ------------- FUNCTIONS -------------
+
+        // Open a specific section
+        function openSection(index, title) {
+            playClickSound();
+            isReviewAll = false;
+            currentSectionTitle = title;
+            const section = sections[index];
+            if (!section) return;
+
+            // Build flat list of cards for this section
+            currentCards = section.cards.map(c => ({ q: c.q, a: c.a, sectionTitle: title }));
+            currentIndex = 0;
+
+            // Show flashcard area, hide menu
+            menuButtons.style.display = 'none';
+            flashcardArea.classList.add('active');
+
+            // Render current card
+            renderCard();
+        }
+
+        // Open review all (all cards from all sections)
+        function openReviewAll() {
+            playClickSound();
+            isReviewAll = true;
+            currentSectionTitle = "مرور تمام سوالات";
+            // Concatenate all cards from all sections
+            currentCards = [];
+            sections.forEach(sec => {
+                sec.cards.forEach(c => {
+                    currentCards.push({ 
+                        q: c.q, 
+                        a: c.a, 
+                        sectionTitle: sec.title 
+                    });
+                });
+            });
+            currentIndex = 0;
+
+            menuButtons.style.display = 'none';
+            flashcardArea.classList.add('active');
+
+            renderCard();
+        }
+
+        // Render the current card
+        function renderCard() {
+            if (!currentCards.length) return;
+
+            const card = currentCards[currentIndex];
+            // Update progress
+            progressIndicator.textContent = `${currentIndex + 1} / ${currentCards.length}`;
+
+            // Set question and answer
+            questionText.textContent = card.q;
+            answerText.textContent = card.a;
+
+            // Reset flip state
+            flashcard.classList.remove('flipped');
+
+            // Update nav buttons disabled state
+            prevBtn.disabled = (currentIndex === 0);
+            nextBtn.disabled = (currentIndex === currentCards.length - 1);
+        }
+
+        // Flip card
+        function flipCard() {
+            flashcard.classList.toggle('flipped');
+            playFlipSound();
+        }
+
+        // Go to previous card
+        function prevCard() {
+            if (currentIndex > 0) {
+                playClickSound();
+                currentIndex--;
+                renderCard();
+            }
+        }
+
+        // Go to next card
+        function nextCard() {
+            if (currentIndex < currentCards.length - 1) {
+                playClickSound();
+                currentIndex++;
+                renderCard();
+            }
+        }
+
+        // Back to menu
+        function backToMenu() {
+            playClickSound();
+            flashcardArea.classList.remove('active');
+            menuButtons.style.display = 'flex';
+            // Reset flip
+            flashcard.classList.remove('flipped');
+        }
+
+        // ------------- EVENT LISTENERS -------------
+        // Click on card to flip
+        document.getElementById('cardContainer').addEventListener('click', function(e) {
+            // Prevent flip if clicking on nav buttons or back button (though they are outside)
+            if (e.target.closest('.nav-btn') || e.target.closest('.back-to-menu')) return;
+            flipCard();
+        });
+
+        // Keyboard navigation (optional)
+        document.addEventListener('keydown', function(e) {
+            if (!flashcardArea.classList.contains('active')) return;
+            if (e.key === 'ArrowLeft') {
+                // In RTL, left arrow should go to next (since next is on the left visually? Actually we have "بعدی" on the right side. Let's keep intuitive: right arrow = next, left arrow = prev)
+                // For RTL: "قبلی" is on the right, "بعدی" on the left. So ArrowRight -> prev, ArrowLeft -> next
+                if (e.key === 'ArrowRight') {
+                    prevCard();
+                } else if (e.key === 'ArrowLeft') {
+                    nextCard();
+                } else if (e.key === ' ') {
+                    e.preventDefault();
+                    flipCard();
+                }
+            } else if (e.key === 'ArrowRight') {
+                prevCard();
+            } else if (e.key === 'ArrowLeft') {
+                nextCard();
+            } else if (e.key === ' ') {
+                e.preventDefault();
+                flipCard();
+            }
+        });
+
+        // Initialize audio context on first interaction
+        document.body.addEventListener('click', function initAudio() {
+            if (!audioCtx) {
+                audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            }
+            if (audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+            document.body.removeEventListener('click', initAudio);
+        }, { once: true });
+
+    </script>
+
+</body></html>
